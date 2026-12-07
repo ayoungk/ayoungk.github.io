@@ -23,6 +23,7 @@ Best way to reach me is an email `ayoungk at snu dot ac dot kr`.
 
 ## Current Leadership
 - Director, [RPM Robotics Lab](https://rpm.snu.ac.kr/)
+- Elected Member, [IEEE RAS Administrative Committee (AdCom) (2027–2029)](https://www.ieee-ras.org/about-ras/governance/administrative-committee/)
 - **Program Chair**, [RSS 2028](https://roboticsconference.org/)
 - **Program Chair**, IEEE ICRA 2030
 - **IEEE RAS Distinguished Lecturer** ([Program](https://www.ieee-ras.org/membership/distinguished-lecturer-program/))
